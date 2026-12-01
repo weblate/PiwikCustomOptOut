@@ -1,1 +1,14 @@
-{}
+{
+    "CustomOptOut": {
+        "DefaultCssFile": "קובץ גיליון סגנון כברירת מחדל",
+        "DefaultCssFileDescription": "קובץ CSS זה ישמש אם לא נבחר עמוד.",
+        "DefaultCssStyles": "גיליונות סגנון כברירת מחדל",
+        "DefaultCssStylesDescription": "סגנונות CSS אלה ישמשו אם לא נבחר עמוד.",
+        "EditorThemeDescription": "בחירת ערכת נושא לעורך.",
+        "EditorThemeOptionName": "ערכת הנושא של העורך",
+        "EnableJavascriptInjection": "הפעלת שדות JavaScript",
+        "EnableJavascriptInjectionDescription": "הפעלת אפשרות זו מציגה שדות להזנת JavaScript.",
+        "ShowEditorDescription": "הפעלת אפשרות זו מציגה את קוד ה-\"CSS המותאם\" בעורך CSS פשוט.",
+        "ShowEditorOptionName": "הפעלת עורך CSS"
+    }
+}
